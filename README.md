@@ -78,6 +78,12 @@ Each article has its own folder with language-specific README files:
   [EN](java-core/scope-and-name-resolution/shadowing-hiding-and-obscuring/README.en.md) - 
   [PT-BR](java-core/scope-and-name-resolution/shadowing-hiding-and-obscuring/README.pt-br.md)
 
+### Memory management
+
+- **Stack And Heap in Java**  
+  [EN](java-core/memory-management/stack-and-heap/README.en.md) - 
+  [PT-BR](java-core/memory-management/stack-and-heap/README.pt-br.md)
+
 
 ## 🤝 Feedback and contributions
 
