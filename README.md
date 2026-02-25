@@ -1,4 +1,4 @@
-# Java Core Notes ☕📘
+﻿# Java Core Notes ☕📘
 
 This repository contains **technical articles and notes about Java language fundamentals**
 (Java Core), focusing on concepts that truly matter in real-world Java development.
@@ -84,6 +84,10 @@ Each article has its own folder with language-specific README files:
   [EN](java-core/memory-management/stack-and-heap/README.en.md) - 
   [PT-BR](java-core/memory-management/stack-and-heap/README.pt-br.md)
 
+- **Garbage Collector in Java**  
+  [EN](java-core/memory-management/garbage-collector/README.en.md) - 
+  [PT-BR](java-core/memory-management/garbage-collector/README.pt-br.md)
+
 
 ## 🤝 Feedback and contributions
 
@@ -91,3 +95,4 @@ Suggestions, corrections, and discussions are welcome.
 The goal is continuous learning and improvement.
 
 ---
+
